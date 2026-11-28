@@ -1,0 +1,15 @@
+body {
+  display: grid;
+  place-items: center;
+  min-height: 25vh;
+  margin: 0;
+  text-align: center;
+}
+
+#audioPlayer {
+  width: 100%;
+  max-width: 400px;
+  height: 40px;
+  border-radius: 30px;
+  border-radius: 40%;
+}
